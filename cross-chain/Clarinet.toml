@@ -1,0 +1,11 @@
+[project]
+name = "cross-chain"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.sBTC-bridge]
+path = "contracts/sBTC-bridge.clar"
+depends_on = []
